@@ -135,3 +135,13 @@
 /* The Rwanda graphic is a geographic silhouette, not a framed tile. */
 .rwanda-map-wrap{border:0;border-radius:0;background:transparent;padding:0}
 .rwanda-map{height:auto;max-height:300px;object-fit:contain}
+@media(max-width:650px){
+ .form-side{flex:0 0 auto;padding:12px 20px 10px}
+ .form-wrap{min-height:0}
+ .form-side form{flex:0 0 auto}
+ .form-side #stepContent{flex:0 0 auto;padding:20px 0 14px;align-items:flex-start}
+ .question-screen{margin:0}
+ .form-actions{margin-top:2px}
+ .privacy-note{margin-top:10px}
+ .form-footer{margin-top:12px;padding-top:10px}
+}
