@@ -154,3 +154,36 @@
 
 /* Center the question and its navigation within the form column. */
 @media(min-width:651px){.form-side form{justify-content:center}}
+
+/* Compact package pricing with all travel inclusions visible in the retreat panel. */
+.package-pricing{display:grid;gap:8px;margin:0 0 2px}
+.package-pricing>.fact-label{color:#FAD201}
+.package-category{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;padding-top:5px;border-top:1px solid rgba(250,209,1,.55)}
+.package-category> b{font-size:10px;letter-spacing:.1em;color:#FAD201}
+.package-category>small{font-size:10px;color:rgba(255,255,255,.78)}
+.package-rate{display:grid;grid-template-columns:minmax(0,1fr);align-items:baseline;gap:1px;font-size:11px;color:rgba(255,255,255,.86)}
+.package-rate>b{font-size:12px;font-weight:600;color:#fff;text-align:left}
+.package-rate>b small{font-size:10px;font-weight:400;color:rgba(255,255,255,.82);white-space:nowrap}
+.retreat-inclusions{display:grid;gap:3px;padding-top:5px;border-top:1px solid rgba(250,209,1,.55);font-size:10px}
+.retreat-inclusions>b{font-size:9px;letter-spacing:.09em;color:#FAD201;margin-top:3px}
+.retreat-inclusions>span{color:rgba(255,255,255,.86);line-height:1.35}
+.package-pricing .rate-note{font-size:9px}
+@media(max-width:650px){
+ .intro{min-height:0;max-height:none;overflow:visible;padding:14px 18px 12px}
+ .trip-facts{width:calc(100% - 145px);max-width:calc(100% - 145px);padding:0;margin:0 0 8px}
+ .trip-fact:first-child .fact-label{display:block;font-size:7px}
+ .trip-fact:first-child b{font-size:11px}
+ .package-pricing{width:calc(100% - 145px);max-width:calc(100% - 145px);gap:5px;margin:0}
+ .package-pricing>.fact-label{font-size:7px}
+ .package-category{gap:2px;padding-top:3px}
+ .package-category>b{font-size:8px}
+ .package-category>small{font-size:8px;line-height:1.2}
+ .package-rate{display:block;font-size:9px;line-height:1.2}
+ .package-rate>b{display:block;text-align:left;font-size:10px}
+ .package-rate>b small{font-size:8px}
+ .retreat-inclusions{gap:2px;padding-top:3px;font-size:8px}
+ .retreat-inclusions>b{font-size:7px;margin-top:2px}
+ .package-pricing .rate-note{font-size:7px}
+ .maps-panel{top:8px;width:clamp(120px,36vw,155px)}
+ .rwanda-map{max-height:150px}
+}

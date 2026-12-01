@@ -1,6 +1,6 @@
 # House of Flames — Rwanda 2027
 
-A responsive, browser-only registration experience for the 16–19 June 2027 trip.
+A responsive, browser-only registration experience for the 16–20 June 2027 trip.
 
 ## Run locally
 
