@@ -62,3 +62,65 @@
  .review-item>b{grid-column:1}
  .review-edit{grid-column:2;grid-row:2;min-height:36px}
 }
+
+/* Keep controls close to their expected answers; reserve the form column for prompts. */
+.answer-wrap>input{width:auto;max-width:100%}
+.answer-wrap>input[type=date]{width:clamp(12rem,20vw,16rem)}
+.answer-wrap>input[type=text],.answer-wrap>input[type=email]{min-width:0}
+.answer-wrap:has(>textarea){width:min(100%,42rem)}
+.answer-wrap>textarea{width:100%}
+.country-select{width:fit-content;max-width:100%;grid-template-columns:34px minmax(0,1fr);padding-inline:14px;gap:8px}
+.country-select select{width:clamp(12rem,21vw,16rem);max-width:100%}
+.phone-split{width:clamp(18rem,32vw,24rem);max-width:100%;grid-template-columns:minmax(124px,.45fr) minmax(0,1fr)}
+.phone-split input{min-width:0}
+.intro-content{display:flex;flex:1;flex-direction:column;min-height:0}
+.maps-panel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(150px,.8fr);align-items:center;gap:clamp(12px,2vw,28px);flex:1;min-height:250px;margin-top:8px}
+.world-globe{grid-column:auto;width:100%;max-width:none;max-height:min(38vh,430px);margin:0;object-fit:contain}
+.rwanda-map-wrap{grid-column:auto;width:100%;max-width:300px;margin:0 auto;padding:clamp(10px,1.4vw,20px);}
+.map-title{display:grid;gap:4px;white-space:normal;line-height:1.25;font-size:clamp(10px,.85vw,15px);letter-spacing:.08em;text-align:center}
+.map-title span{display:block;color:rgba(255,255,255,.82);font-size:.9em;letter-spacing:.07em}
+.rwanda-map{height:clamp(130px,22vh,260px);margin-top:8px}
+.companion-fields{display:grid;width:min(100%,34rem);gap:12px}
+.companion-entry{display:grid;grid-template-columns:5.5rem minmax(0,1fr);align-items:center;gap:12px}
+.companion-entry>span{font-size:12px;color:var(--soft)}
+.companion-entry input{width:auto;max-width:100%;min-height:54px;border:1px solid var(--line);border-radius:999px;background:#fff;padding:0 16px;font:400 16px var(--font);outline:none}
+.companion-entry input:focus{border-color:#000;box-shadow:0 0 0 3px rgba(0,0,0,.12)}
+/* Keep the retreat panel pinned beside the form and let its map area use the remaining height. */
+.intro{position:sticky;top:78px;height:calc(100vh - 78px);min-height:540px;overflow-y:auto;scrollbar-width:none}
+.intro::-webkit-scrollbar{display:none}
+.maps-panel{min-height:clamp(270px,32vh,500px)}
+.world-globe{max-height:min(42vh,480px)}
+.rwanda-map{height:clamp(150px,25vh,300px)}
+@media(max-width:900px){
+ .intro{top:78px;height:calc(100vh - 78px);min-height:500px}
+ .maps-panel{grid-template-columns:minmax(0,1.1fr) minmax(120px,.9fr);min-height:clamp(250px,34vh,390px);gap:12px}
+ .world-globe{max-height:min(38vh,370px)}
+ .rwanda-map{height:clamp(140px,25vh,270px)}
+ .rwanda-map-wrap{max-width:none}
+ .map-title{font-size:clamp(9px,1.2vw,12px)}
+ .answer-wrap>input[type=date]{width:clamp(11rem,32vw,15rem)}
+ .country-select select{width:clamp(11rem,30vw,15rem)}
+}
+@media(max-width:650px){
+ .intro{position:relative;top:auto;height:auto;min-height:0;overflow:visible}
+ .intro-content,.maps-panel{display:contents}
+ .world-globe{display:none}
+ .trip-facts{width:calc(100% - 88px);max-width:calc(100% - 88px)}
+ .trip-fact:nth-child(2){display:grid;gap:2px;min-width:0}
+ .trip-fact:nth-child(2) .fact-label{width:auto}
+ .trip-fact:nth-child(2)>b,.converted,.rate-note{width:auto;max-width:100%;overflow-wrap:anywhere}
+ .converted{font-size:9px}
+ .rate-note{font-size:8px}
+ .rwanda-map-wrap{grid-column:2;grid-row:1;width:76px;max-width:76px;margin:0;padding:6px 5px;align-self:center}
+ .map-title{font-size:6px;letter-spacing:.03em;gap:2px}
+ .map-title span{font-size:5px;letter-spacing:.01em}
+ .rwanda-map{height:54px;margin-top:4px}
+ .country-select{width:min(100%,18rem);grid-template-columns:28px minmax(0,1fr);padding-inline:12px;gap:5px}
+ .country-select select{width:100%;font-size:14px}
+ .phone-split{width:min(100%,25rem);grid-template-columns:122px minmax(0,1fr)}
+ .phone-split input{width:100%}
+ .answer-wrap>input[type=date]{width:min(100%,14rem)}
+ .companion-fields{width:100%;gap:10px}
+ .companion-entry{grid-template-columns:5rem minmax(0,1fr);gap:8px}
+ .companion-entry input{width:100%;min-width:0}
+}
