@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="578 254 11 12" role="img" aria-labelledby="title desc">
+<title id="title">Map of Rwanda</title>
+<desc id="desc">Rwanda highlighted in green with Kigali marked in gold.</desc>
+<path d="M584.471,257.068L585.560,258.842L585.385,260.692L584.581,261.091L583.107,260.885L582.244,262.675L580.561,262.428L580.830,260.708L581.213,260.466L581.329,258.594L582.134,257.718L582.804,258.039L584.471,257.068" fill="#20603D" stroke="#00A1DE" stroke-width=".24" stroke-linejoin="round"/>
+<circle cx="583.65" cy="260.55" r=".43" fill="#FAD201" stroke="#ffffff" stroke-width=".16"/>
+<path d="M584.15 260.55h1.35" stroke="#FAD201" stroke-width=".15"/>
+<text x="585.6" y="260.75" font-family="Google Sans Flex,Arial,sans-serif" font-size=".75" fill="#ffffff" font-weight="700">KIGALI</text>
+</svg>

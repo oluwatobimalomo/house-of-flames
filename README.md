@@ -21,3 +21,7 @@ The project URL and browser-safe publishable key are read from `supabase-config.
 Run the local preview with `python3 -m http.server 8001` and open [http://localhost:8001](http://localhost:8001). The Supabase client is loaded from jsDelivr, so an internet connection is needed for online submissions. Responses are also saved in browser local storage so a failed submission can be retried from the same device.
 
 Google Sans Flex loads from Google Fonts when internet access is available; the page has system font fallbacks.
+
+## Map artwork
+
+The local globe and Rwanda SVG maps use country paths from [GuardianInteractive/world-map](https://github.com/GuardianInteractive/world-map), derived from [Natural Earth](https://www.naturalearthdata.com/). The SVG artwork is stored in `assets/` so the maps work without fetching map files at runtime.
