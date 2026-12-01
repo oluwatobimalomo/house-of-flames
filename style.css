@@ -151,3 +151,6 @@
 .question-screen{margin:0}
 .form-footer{margin-top:auto}
 @media(max-width:650px){.form-side #stepContent{padding:24px 0 14px}.form-footer{margin-top:18px;padding-top:8px}}
+
+/* Center the question and its navigation within the form column. */
+@media(min-width:651px){.form-side form{justify-content:center}}
