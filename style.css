@@ -76,7 +76,7 @@
 .intro-content{display:flex;flex:1;flex-direction:column;min-height:0}
 .maps-panel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(150px,.8fr);align-items:center;gap:clamp(12px,2vw,28px);flex:1;min-height:250px;margin-top:8px}
 .world-globe{grid-column:auto;width:100%;max-width:none;max-height:min(38vh,430px);margin:0;object-fit:contain}
-.rwanda-map-wrap{grid-column:auto;width:100%;max-width:300px;margin:0 auto;padding:clamp(10px,1.4vw,20px);}
+.rwanda-map-wrap{position:relative;right:auto;bottom:auto;z-index:1;grid-column:auto;width:100%;max-width:300px;margin:0 auto;padding:clamp(10px,1.4vw,20px);}
 .map-title{display:grid;gap:4px;white-space:normal;line-height:1.25;font-size:clamp(10px,.85vw,15px);letter-spacing:.08em;text-align:center}
 .map-title span{display:block;color:rgba(255,255,255,.82);font-size:.9em;letter-spacing:.07em}
 .rwanda-map{height:clamp(130px,22vh,260px);margin-top:8px}
@@ -102,19 +102,22 @@
  .country-select select{width:clamp(11rem,30vw,15rem)}
 }
 @media(max-width:650px){
- .intro{position:relative;top:auto;height:auto;min-height:0;overflow:visible}
- .intro-content,.maps-panel{display:contents}
+ .layout{align-items:stretch}
+ .intro{position:relative;top:auto;align-self:stretch;width:100%;height:auto;min-height:300px;flex:0 0 auto;overflow:visible}
+ .intro{display:block}
+ .intro-content{display:grid;grid-template-columns:minmax(0,1fr);}
+ .maps-panel{display:grid;grid-template-columns:minmax(0,1fr);min-height:0;margin:8px 0 0}
  .world-globe{display:none}
- .trip-facts{width:calc(100% - 88px);max-width:calc(100% - 88px)}
+ .trip-facts{grid-column:1;width:100%;max-width:100%;}
  .trip-fact:nth-child(2){display:grid;gap:2px;min-width:0}
  .trip-fact:nth-child(2) .fact-label{width:auto}
  .trip-fact:nth-child(2)>b,.converted,.rate-note{width:auto;max-width:100%;overflow-wrap:anywhere}
  .converted{font-size:9px}
  .rate-note{font-size:8px}
- .rwanda-map-wrap{grid-column:2;grid-row:1;width:76px;max-width:76px;margin:0;padding:6px 5px;align-self:center}
- .map-title{font-size:6px;letter-spacing:.03em;gap:2px}
- .map-title span{font-size:5px;letter-spacing:.01em}
- .rwanda-map{height:54px;margin-top:4px}
+ .rwanda-map-wrap{position:relative;right:auto;bottom:auto;grid-column:1;width:100%;max-width:132px;margin:0 auto;padding:8px 6px;align-self:center}
+ .map-title{font-size:8px;letter-spacing:.04em;gap:2px}
+ .map-title span{font-size:7px;letter-spacing:.02em}
+ .rwanda-map{height:78px;margin-top:4px}
  .country-select{width:min(100%,18rem);grid-template-columns:28px minmax(0,1fr);padding-inline:12px;gap:5px}
  .country-select select{width:100%;font-size:14px}
  .phone-split{width:min(100%,25rem);grid-template-columns:122px minmax(0,1fr)}
@@ -123,4 +126,8 @@
  .companion-fields{width:100%;gap:10px}
  .companion-entry{grid-template-columns:5rem minmax(0,1fr);gap:8px}
  .companion-entry input{width:100%;min-width:0}
+ .review-item{grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:3px 8px;padding:8px 0}
+ .review-item>span{grid-column:1;grid-row:1}
+ .review-item>b{grid-column:1;grid-row:2;min-width:0}
+ .review-item .review-edit{grid-column:2;grid-row:1 / span 2;align-self:center;min-height:34px;padding:0 12px}
 }
