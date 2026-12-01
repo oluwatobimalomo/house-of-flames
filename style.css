@@ -250,3 +250,20 @@
  .rwanda-map{height:clamp(65px,13vh,94px);margin-top:1px}
  .map-title{font-size:9px}
 }
+
+/* Let the maps sit quietly behind the form while keeping every control clear. */
+.form-side{position:relative;isolation:isolate;overflow:hidden}
+.form-wrap{position:relative;z-index:1}
+.question-maps{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.question-map-globe,.question-map-rwanda{position:absolute;display:block;height:auto;object-fit:contain;pointer-events:none}
+.question-map-globe{width:clamp(250px,32vw,440px);right:4%;top:23%;opacity:.11}
+.question-map-rwanda{width:clamp(115px,15vw,205px);right:8%;bottom:4%;opacity:.075}
+@media(max-width:900px){
+ .question-map-globe{width:clamp(210px,40vw,330px);right:1%;top:26%;opacity:.075}
+ .question-map-rwanda{width:clamp(90px,20vw,145px);right:4%;bottom:3%;opacity:.055}
+}
+@media(max-width:650px){
+ .form-side{overflow:hidden}
+ .question-map-globe{width:clamp(190px,55vw,280px);right:-5%;top:24%;opacity:.055}
+ .question-map-rwanda{width:clamp(82px,24vw,125px);right:2%;bottom:2%;opacity:.045}
+}
