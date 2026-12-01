@@ -24,4 +24,4 @@ Google Sans Flex loads from Google Fonts when internet access is available; the 
 
 ## Map artwork
 
-The local globe and Rwanda SVG maps use country paths from [GuardianInteractive/world-map](https://github.com/GuardianInteractive/world-map), derived from [Natural Earth](https://www.naturalearthdata.com/). The SVG artwork is stored in `assets/` so the maps work without fetching map files at runtime.
+The local globe uses country paths from [GuardianInteractive/world-map](https://github.com/GuardianInteractive/world-map), derived from [Natural Earth](https://www.naturalearthdata.com/). The Rwanda silhouette follows the country polygon in [glynnbird/countriesgeojson](https://github.com/glynnbird/countriesgeojson), also derived from Natural Earth; flag colours and the Kigali marker are applied in the local SVG. The SVG artwork is stored in `assets/` so the maps work without fetching map files at runtime.

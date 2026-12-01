@@ -103,21 +103,21 @@
 }
 @media(max-width:650px){
  .layout{align-items:stretch}
- .intro{position:relative;top:auto;align-self:stretch;width:100%;height:auto;min-height:300px;flex:0 0 auto;overflow:visible}
+ .intro{position:relative;top:auto;align-self:stretch;width:100%;height:auto;min-height:200px;flex:0 0 auto;overflow:hidden}
  .intro{display:block}
  .intro-content{display:grid;grid-template-columns:minmax(0,1fr);}
- .maps-panel{display:grid;grid-template-columns:minmax(0,1fr);min-height:0;margin:8px 0 0}
+ .maps-panel{position:absolute;top:8px;right:0;display:grid;grid-template-columns:minmax(0,1fr);width:clamp(120px,36vw,155px);min-height:0;margin:0;gap:0}
  .world-globe{display:none}
- .trip-facts{grid-column:1;width:100%;max-width:100%;}
+ .trip-facts{grid-column:1;width:calc(100% - 145px);max-width:calc(100% - 145px);}
  .trip-fact:nth-child(2){display:grid;gap:2px;min-width:0}
  .trip-fact:nth-child(2) .fact-label{width:auto}
  .trip-fact:nth-child(2)>b,.converted,.rate-note{width:auto;max-width:100%;overflow-wrap:anywhere}
  .converted{font-size:9px}
  .rate-note{font-size:8px}
- .rwanda-map-wrap{position:relative;right:auto;bottom:auto;grid-column:1;width:100%;max-width:132px;margin:0 auto;padding:8px 6px;align-self:center}
- .map-title{font-size:8px;letter-spacing:.04em;gap:2px}
+ .rwanda-map-wrap{position:relative;right:auto;bottom:auto;grid-column:1;width:100%;max-width:none;margin:0 auto;padding:0;align-self:center;border:0;border-radius:0;background:transparent}
+ .map-title{font-size:8px;letter-spacing:.04em;gap:2px;color:#fff}
  .map-title span{font-size:7px;letter-spacing:.02em}
- .rwanda-map{height:78px;margin-top:4px}
+ .rwanda-map{height:auto;width:100%;margin-top:4px}
  .country-select{width:min(100%,18rem);grid-template-columns:28px minmax(0,1fr);padding-inline:12px;gap:5px}
  .country-select select{width:100%;font-size:14px}
  .phone-split{width:min(100%,25rem);grid-template-columns:122px minmax(0,1fr)}
@@ -131,3 +131,7 @@
  .review-item>b{grid-column:1;grid-row:2;min-width:0}
  .review-item .review-edit{grid-column:2;grid-row:1 / span 2;align-self:center;min-height:34px;padding:0 12px}
 }
+
+/* The Rwanda graphic is a geographic silhouette, not a framed tile. */
+.rwanda-map-wrap{border:0;border-radius:0;background:transparent;padding:0}
+.rwanda-map{height:auto;max-height:300px;object-fit:contain}

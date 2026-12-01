@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="578 254 11 12" role="img" aria-labelledby="title desc">
-<title id="title">Map of Rwanda</title>
-<desc id="desc">Rwanda highlighted in green with Kigali marked in gold.</desc>
-<path d="M584.471,257.068L585.560,258.842L585.385,260.692L584.581,261.091L583.107,260.885L582.244,262.675L580.561,262.428L580.830,260.708L581.213,260.466L581.329,258.594L582.134,257.718L582.804,258.039L584.471,257.068" fill="#20603D" stroke="#00A1DE" stroke-width=".24" stroke-linejoin="round"/>
-<circle cx="583.65" cy="260.55" r=".43" fill="#FAD201" stroke="#ffffff" stroke-width=".16"/>
-<path d="M584.15 260.55h1.35" stroke="#FAD201" stroke-width=".15"/>
-<text x="585.6" y="260.75" font-family="Google Sans Flex,Arial,sans-serif" font-size=".75" fill="#ffffff" font-weight="700">KIGALI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 223 223" role="img" aria-labelledby="title desc">
+  <title id="title">Map of Rwanda</title>
+  <desc id="desc">Rwanda's geographic boundary filled with the colours of its flag, with Kigali marked.</desc>
+  <defs>
+    <clipPath id="rwanda-boundary">
+      <path d="M167.30 4 L214.95 71.71 L208.01 142.31 L173.37 157.50 L109.61 149.66 L72.87 217.98 L0 208.55 L11.11 142.91 L27.59 133.65 L32.04 62.25 L66.54 28.80 L95.59 41.04 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rwanda-boundary)">
+    <path fill="#00A1DE" d="M0 0h223v111.5H0z"/>
+    <path fill="#FAD201" d="M0 111.5h223v55.75H0z"/>
+    <path fill="#20603D" d="M0 167.25h223V223H0z"/>
+  </g>
+  <path d="M167.30 4 L214.95 71.71 L208.01 142.31 L173.37 157.50 L109.61 149.66 L72.87 217.98 L0 208.55 L11.11 142.91 L27.59 133.65 L32.04 62.25 L66.54 28.80 L95.59 41.04 Z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="124" cy="98" r="6" fill="#000" stroke="#fff" stroke-width="3"/>
+  <path d="M130 98h15" stroke="#fff" stroke-width="2"/>
+  <text x="148" y="102" font-family="Arial,sans-serif" font-size="9" fill="#fff" font-weight="700" letter-spacing=".5">KIGALI</text>
 </svg>
