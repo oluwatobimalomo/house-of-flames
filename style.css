@@ -284,12 +284,6 @@
 .retreat-inclusions>b,.retreat-inclusions>div>b{margin:0;font-size:9px;letter-spacing:.12em;color:#FAD201}
 .retreat-inclusions>div>span{color:rgba(255,255,255,.88)}
 .package-pricing .rate-note{grid-column:1/-1;margin-top:-3px;font-size:9px;color:rgba(255,255,255,.72)}
-.whatsapp-cta{display:flex;align-items:center;gap:12px;min-height:58px;margin-top:18px;padding:10px 14px;border:1px solid rgba(255,255,255,.48);border-radius:12px;color:#fff;text-decoration:none;background:rgba(0,0,0,.12);transition:background .15s,border-color .15s}
-.whatsapp-cta:hover,.whatsapp-cta:focus-visible{background:rgba(0,0,0,.24);border-color:#fff;outline:2px solid #fff;outline-offset:2px}
-.whatsapp-symbol{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:#25D366;color:#062a16;font-size:18px;font-weight:600}
-.whatsapp-cta>span:nth-child(2){display:grid;gap:2px;min-width:0}
-.whatsapp-cta b{font-size:12px;font-weight:600}
-.whatsapp-cta small{font-size:10px;line-height:1.35;color:rgba(255,255,255,.76)}
 .whatsapp-arrow{margin-inline-start:auto;font-size:18px}
 .intro-bottom{margin-top:16px}
 @media(min-width:1150px){
@@ -305,7 +299,6 @@
  .intro h1{margin-block:8px}
  .trip-facts{margin-top:10px}
  .retreat-inclusions{gap:12px;font-size:10px}
- .whatsapp-cta{margin-top:14px}
 }
 @media(max-width:650px){
  .intro{padding:16px 18px 14px;overflow:visible}
@@ -329,13 +322,7 @@
  .retreat-inclusions{grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;font-size:10px}
  .retreat-inclusions>div>b{font-size:8px}
  .package-pricing .rate-note{font-size:8px}
- .whatsapp-cta{min-height:54px;margin-top:14px;padding:9px 11px;gap:10px}
- .whatsapp-symbol{width:29px;height:29px;font-size:16px}
- .whatsapp-cta b{font-size:11px}
- .whatsapp-cta small{font-size:9px}
  .intro-bottom{display:none}
 }
-.whatsapp-symbol svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.whatsapp-symbol svg path+path{fill:currentColor;stroke:none}
 .retreat-inclusions .rate-note{grid-column:1/-1;margin-top:-4px;font-size:9px;color:rgba(255,255,255,.72)}
 @media(min-width:390px) and (max-width:650px){.package-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.package-category{padding-inline:10px}.package-rate{grid-template-columns:minmax(0,1fr);gap:2px}.package-rate>b{text-align:left;white-space:normal}}
